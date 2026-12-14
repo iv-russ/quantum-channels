@@ -1,0 +1,66 @@
+{
+  "worker_id": "w01",
+  "findings": [
+    {
+      "paper_title": "Quantum Control Landscape for a Λ‐atom in the Vicinity of Second‐Order Traps",
+      "paper_url": "https://doi.org/10.1002/ijch.201100165",
+      "answer": "The paper establishes that the previously identified second-order traps for a three-level Λ-system are not genuine local maxima: control variations exist that increase the objective. This increase begins at best at fourth order for weak variations, explaining optimization difficulties without establishing suboptimal local optima. GRAPE and BFGS investigations support the analytical result for the dynamic landscape near the zero control.",
+      "solution_summary": "Second-order traps need not be local optima: higher-order ascent directions exist despite difficulties for gradient optimization.",
+      "quotes": [
+        {
+          "text": "are not local maxima: there exist directions in the space of controls in which the objective grows.",
+          "why": "Explicitly distinguishes second-order trapping from a genuine suboptimal local maximum.",
+          "location": "User-supplied abstract",
+          "source_url": "https://doi.org/10.1002/ijch.201100165"
+        },
+        {
+          "text": "The growth of the objective is slow — at best 4th order for weak variations of the control.",
+          "why": "Identifies higher-order escape; restored exact punctuation from input.json after ASCII transport corruption.",
+          "location": "User-supplied abstract",
+          "source_url": "https://doi.org/10.1002/ijch.201100165"
+        }
+      ],
+      "evidence_level": "Analytical result with supporting numerical experiments, as reported in the supplied abstract.",
+      "limitations": [
+        "Extraction uses the user-supplied abstract; the publisher URL could not be retrieved. This result concerns the specified Λ-system traps, not all dynamic control landscapes.",
+        "Both specified glossaries were reread directly and returned ENOENT: C:\\Users\\admin\\Documents\\tree\\glossary.txt; C:\\Users\\admin\\Documents\\tree\\Quantum channels\\koi-structure\\glossary.txt. Supplied glossary texts were empty. No disk search was performed.",
+        "Direct reads of AGENTS.md at the working directory and its ancestors returned ENOENT. No applicable project skills were supplied."
+      ],
+      "source_urls": [
+        "https://doi.org/10.1002/ijch.201100165"
+      ]
+    },
+    {
+      "paper_title": "Quantum channels, complex Stiefel manifolds, and optimization",
+      "paper_url": "https://doi.org/10.1007/s11128-025-04782-x",
+      "answer": "The paper proves that continuous convex objectives have no suboptimal local minima, and continuous concave objectives no suboptimal local maxima, over all quantum channels and their corresponding complex Stiefel parametrizations. Consequently, observable expectation objectives have neither type, while the specified channel/gate generation costs have no suboptimal minima. These are kinematic theorems, not a general exclusion of traps in dynamic control landscapes ([v1, §6](https://arxiv.org/html/2408.09820v1#S6)).",
+      "solution_summary": "Topology transfers extrema between channel and Stiefel representations; convexity excludes suboptimal minima, and concavity excludes suboptimal maxima.",
+      "quotes": [
+        {
+          "text": "has no local but not global minima (maxima) points",
+          "why": "Theorem 8 applies this conclusion to continuous convex (concave) objectives in both representations.",
+          "location": "arXiv v1, §6, Theorem 8; equivalent statement in v2, §5, Theorem 4",
+          "source_url": "https://arxiv.org/html/2408.09820v1#S6"
+        },
+        {
+          "text": "the existence of local but non-global extrema in this case requires further analysis.",
+          "why": "The opposite optimization directions are not covered by the absence theorem.",
+          "location": "arXiv v1, §6, paragraph following the applications of Theorem 8",
+          "source_url": "https://arxiv.org/html/2408.09820v1#S6"
+        }
+      ],
+      "evidence_level": "Rigorous analytical theorems: extrema correspondence and convexity/concavity arguments; not numerical evidence.",
+      "limitations": [
+        "Results concern optimization over the entire channel space. They do not automatically extend to restricted reachable channels or to the map from physical controls to channels.",
+        "For general convex objectives, suboptimal maxima are not excluded; for general concave objectives, suboptimal minima are not excluded.",
+        "Publisher text was unavailable. The relevant results were checked in arXiv v1 (19 August 2024), §6, Theorems 7–8, and v2 (5 September 2026), §5, Theorems 3–4. The later revision is not treated as identical to the 2025 published version.",
+        "Both specified glossary files returned ENOENT on direct rereading; no terminology substitutions were available."
+      ],
+      "source_urls": [
+        "https://doi.org/10.1007/s11128-025-04782-x",
+        "https://arxiv.org/html/2408.09820v1#S6",
+        "https://arxiv.org/html/2408.09820v2#S5"
+      ]
+    }
+  ]
+}

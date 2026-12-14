@@ -1,0 +1,79 @@
+[
+  {
+    "title": "Are there Traps in Quantum Control Landscapes?",
+    "quoted_words": 13,
+    "quotes": [
+      {
+        "text": "More research will be required to establish if these points are true traps",
+        "location": "Conclusion, immediately before Figure 2; HTML line 67.",
+        "source_url": "https://arxiv.org/html/1508.05434",
+        "verification": "Manually matched against the viewed source text at the cited location"
+      }
+    ],
+    "input_abstract_match": null
+  },
+  {
+    "title": "Quantum Control Landscape for a Λ‐atom in the Vicinity of Second‐Order Traps",
+    "quoted_words": 35,
+    "quotes": [
+      {
+        "text": "are not local maxima: there exist directions in the space of controls in which the objective grows.",
+        "location": "User-supplied abstract",
+        "source_url": "https://doi.org/10.1002/ijch.201100165",
+        "verification": "Exact substring of original input.json abstract"
+      },
+      {
+        "text": "The growth of the objective is slow — at best 4th order for weak variations of the control.",
+        "location": "User-supplied abstract",
+        "source_url": "https://doi.org/10.1002/ijch.201100165",
+        "verification": "Exact substring of original input.json abstract"
+      }
+    ],
+    "input_abstract_match": true
+  },
+  {
+    "title": "Quantum channels, complex Stiefel manifolds, and optimization",
+    "quoted_words": 22,
+    "quotes": [
+      {
+        "text": "has no local but not global minima (maxima) points",
+        "location": "arXiv v1, §6, Theorem 8; equivalent statement in v2, §5, Theorem 4",
+        "source_url": "https://arxiv.org/html/2408.09820v1#S6",
+        "verification": "Manually matched against the viewed source text at the cited location"
+      },
+      {
+        "text": "the existence of local but non-global extrema in this case requires further analysis.",
+        "location": "arXiv v1, §6, paragraph following the applications of Theorem 8",
+        "source_url": "https://arxiv.org/html/2408.09820v1#S6",
+        "verification": "Manually matched against the viewed source text at the cited location"
+      }
+    ],
+    "input_abstract_match": null
+  },
+  {
+    "title": "Exploring the transition-probability-control landscape of open quantum systems: Application to a two-level case",
+    "quoted_words": 15,
+    "quotes": [
+      {
+        "text": "the control landscape does not possess critical points in the space of square-integrable control fields.",
+        "location": "Abstract, second sentence",
+        "source_url": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.88.033420",
+        "verification": "Manually matched against the viewed source text at the cited location"
+      }
+    ],
+    "input_abstract_match": null
+  },
+  {
+    "title": "Quantum Control Landscapes for Generation of H and T Gates in an Open Qubit with Both Coherent and Environmental Drive",
+    "quoted_words": 16,
+    "quotes": [
+      {
+        "text": "This might indicate the possible presence of two isolated minima with different values of the infidelity",
+        "location": "Section 5, paragraph following Table 1",
+        "source_url": "https://www.mdpi.com/2304-6732/10/11/1200",
+        "verification": "Manually matched against the viewed source text at the cited location"
+      }
+    ],
+    "input_abstract_match": null
+  }
+]

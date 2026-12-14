@@ -1,0 +1,22 @@
+{
+  "model_path": "C:/My/ResearcherOS/Quantum channels/model.md",
+  "gamma": ["0", "0.1", "1"],
+  "grids": [4, 8, 16],
+  "final_time": 1,
+  "amplitude_cap": 12,
+  "control_reference": [1.96938943, 1.96410208, 1.91797076],
+  "physical_tolerance": 1e-12,
+  "control_reference_tolerance": 1e-7,
+  "precision_digits": [60, 90],
+  "difference_steps": [0.01, 0.003, 0.001, 0.0003],
+  "radii": ["1", "0.3", "0.1", "0.03", "0.01", "0.003", "0.001"],
+  "random_directions": 128,
+  "seed_base": 20261210,
+  "subspace_seed_offset": 10000,
+  "precision_top": 5,
+  "hessian_floor": 1e-10,
+  "hessian_relative": 1e-8,
+  "precision_multiplier": 10,
+  "increment_floor": 1e-12,
+  "expansion_order": 6
+}

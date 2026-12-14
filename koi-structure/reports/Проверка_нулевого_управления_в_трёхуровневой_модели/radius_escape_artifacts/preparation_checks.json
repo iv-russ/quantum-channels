@@ -1,0 +1,44 @@
+[
+  {
+    "gamma": "0.00001",
+    "delta": 0.0,
+    "trace_error": 0.0,
+    "hermiticity_error": 0.0,
+    "min_state_eigenvalue": 0.0
+  },
+  {
+    "gamma": "0.0001",
+    "delta": 0.0,
+    "trace_error": 0.0,
+    "hermiticity_error": 0.0,
+    "min_state_eigenvalue": 0.0
+  },
+  {
+    "gamma": "0.001",
+    "delta": 0.0,
+    "trace_error": 0.0,
+    "hermiticity_error": 0.0,
+    "min_state_eigenvalue": 0.0
+  },
+  {
+    "gamma": "0.01",
+    "delta": 0.0,
+    "trace_error": 0.0,
+    "hermiticity_error": 0.0,
+    "min_state_eigenvalue": 0.0
+  },
+  {
+    "gamma": "0.1",
+    "delta": 0.0,
+    "trace_error": 0.0,
+    "hermiticity_error": 0.0,
+    "min_state_eigenvalue": 0.0
+  },
+  {
+    "gamma": "0.1",
+    "reference_J": 1.9641020778947538,
+    "trace_error": 8.294176651662416e-19,
+    "hermiticity_error": 4.064094952263067e-16,
+    "min_state_eigenvalue": 0.0
+  }
+]

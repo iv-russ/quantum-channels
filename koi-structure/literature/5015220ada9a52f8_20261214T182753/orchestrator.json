@@ -1,0 +1,99 @@
+{
+  "clusters": [
+    {
+      "key": "singular-local-variations",
+      "label": "Singular controls and higher-order escape",
+      "description": "The 2011 and 2012 studies analyze local variations around the same Λ-system critical controls.",
+      "similarity_basis": "Hessian classification followed by higher-order variation analysis of the same stationary controls.",
+      "paper_titles": [
+        "Are there Traps in Quantum Control Landscapes?",
+        "Quantum Control Landscape for a Λ‐atom in the Vicinity of Second‐Order Traps"
+      ]
+    },
+    {
+      "key": "channel-convexity",
+      "label": "Convexity and channel–Stiefel extrema correspondence",
+      "description": "A topological correspondence and convexity exclude specified kinematic traps.",
+      "similarity_basis": "Open quotient map and convex or concave objectives over the full channel space.",
+      "paper_titles": [
+        "Quantum channels, complex Stiefel manifolds, and optimization"
+      ]
+    },
+    {
+      "key": "no-critical-controls",
+      "label": "Absence of critical controls in a Lindblad model",
+      "description": "A dynamical theorem excludes critical controls in the stated generic two-level setting.",
+      "similarity_basis": "Direct exclusion of stationary controls; detailed proof inspected only through the abstract.",
+      "paper_titles": [
+        "Exploring the transition-probability-control landscape of open quantum systems: Application to a two-level case"
+      ]
+    },
+    {
+      "key": "numerical-gate-minima",
+      "label": "Numerical evidence for unequal gate-synthesis minima",
+      "description": "Repeated gate-synthesis searches reveal separated objective-value peaks and control families.",
+      "similarity_basis": "Numerical distribution of GRAPE outcomes under fixed control parametrization.",
+      "paper_titles": [
+        "Quantum Control Landscapes for Generation of H and T Gates in an Open Qubit with Both Coherent and Environmental Drive"
+      ]
+    }
+  ],
+  "paper_assignments": [
+    {
+      "paper_title": "Are there Traps in Quantum Control Landscapes?",
+      "primary_cluster_key": "singular-local-variations",
+      "cluster_keys": [
+        "singular-local-variations"
+      ],
+      "membership_scores": {
+        "singular-local-variations": 1
+      },
+      "rationale": "Two independent cross-judgments connect the same critical-control variation analysis."
+    },
+    {
+      "paper_title": "Quantum Control Landscape for a Λ‐atom in the Vicinity of Second‐Order Traps",
+      "primary_cluster_key": "singular-local-variations",
+      "cluster_keys": [
+        "singular-local-variations"
+      ],
+      "membership_scores": {
+        "singular-local-variations": 1
+      },
+      "rationale": "Two independent cross-judgments connect the same critical-control variation analysis."
+    },
+    {
+      "paper_title": "Quantum channels, complex Stiefel manifolds, and optimization",
+      "primary_cluster_key": "channel-convexity",
+      "cluster_keys": [
+        "channel-convexity"
+      ],
+      "membership_scores": {
+        "channel-convexity": 1
+      },
+      "rationale": "Distinct solution mechanism; retained as a singleton rather than grouped solely by a shared conclusion."
+    },
+    {
+      "paper_title": "Exploring the transition-probability-control landscape of open quantum systems: Application to a two-level case",
+      "primary_cluster_key": "no-critical-controls",
+      "cluster_keys": [
+        "no-critical-controls"
+      ],
+      "membership_scores": {
+        "no-critical-controls": 1
+      },
+      "rationale": "Distinct solution mechanism; retained as a singleton rather than grouped solely by a shared conclusion."
+    },
+    {
+      "paper_title": "Quantum Control Landscapes for Generation of H and T Gates in an Open Qubit with Both Coherent and Environmental Drive",
+      "primary_cluster_key": "numerical-gate-minima",
+      "cluster_keys": [
+        "numerical-gate-minima"
+      ],
+      "membership_scores": {
+        "numerical-gate-minima": 1
+      },
+      "rationale": "Distinct solution mechanism; retained as a singleton rather than grouped solely by a shared conclusion."
+    }
+  ],
+  "related_work_markdown": "The selected papers distinguish genuine suboptimal local extrema from lower-order trapping and numerical evidence. For singular dynamical controls, the complementary analyses in [1, 2] use local variations of the objective to show why a stationary point can obstruct optimization without being a local maximum. The 2011 construction has a negative-semidefinite Hessian at a suboptimal control, but leaves genuine local maximality unresolved [1]; the 2012 analysis finds ascent directions for the specified Λ-system traps, with improvement appearing at fourth order, and therefore rules out local maximality for those examples [2]. The second-order criterion alone is consequently insufficient to establish a true trap. Rigorous exclusion results operate under different assumptions: a homeomorphism and an open quotient map transfer local extrema between the full channel space and its complex Stiefel representation, excluding suboptimal minima of continuous convex objectives and maxima of continuous concave objectives; affine observable objectives admit neither type [3]. This is a kinematic statement, with no automatic extension to physical control fields or restricted reachable channels. In a particular dynamical setting, the 2013 paper reports no critical points for generic two-level Lindblad transition-probability landscapes over square-integrable controls, thereby excluding local extrema there; this result was checked at abstract level only [4]. Numerical gate synthesis supplies a different level of evidence: for an open qubit with coherent and incoherent control, repeated GRAPE searches within the tested piecewise-constant control parametrization produce two separated objective-value peaks for T-gate costs defined by three or four matrices, suggesting minima of unequal quality without proving local optimality [5]. Single peaks for H and for the two-matrix T objective do not prove absence of traps; moreover, the two-matrix criterion does not certify gate closeness [5]. These observations do not contradict [3], because the variables and feasible sets differ. The results surveyed therefore do not provide a rigorous existence proof of genuine suboptimal local extrema: the positive evidence concerns second-order trapping and numerical candidates, while the absence results remain conditional on the objective, optimization direction, and control domain.\n\n[1] Alexander N. Pechen, David J. Tannor (2011). [Are there Traps in Quantum Control Landscapes?](https://doi.org/10.1103/PhysRevLett.106.120402).\n\n[2] Alexander N. Pechen, David J. Tannor (2012). [Quantum Control Landscape for a Λ‐atom in the Vicinity of Second‐Order Traps](https://doi.org/10.1002/ijch.201100165).\n\n[3] Ivan Russkikh, Boris Volkov, Alexander Pechen (2025). [Quantum channels, complex Stiefel manifolds, and optimization](https://doi.org/10.1007/s11128-025-04782-x).\n\n[4] Fei Yang, Shuang Cong, Ruixing Long, Tak-San Ho, Rebing Wu, Herschel Rabitz (2013). [Exploring the transition-probability-control landscape of open quantum systems: Application to a two-level case](https://doi.org/10.1103/PhysRevA.88.033420).\n\n[5] Vadim N. Petruhanov, Alexander N. Pechen (2023). [Quantum Control Landscapes for Generation of H and T Gates in an Open Qubit with Both Coherent and Environmental Drive](https://doi.org/10.3390/photonics10111200).\n"
+}

@@ -1,0 +1,72 @@
+{
+  "started_utc": "2026-12-10T16:45:59.841160+00:00",
+  "command": [
+    "python",
+    "scripts/zero_control.py",
+    "--config",
+    "zero_control_config.json",
+    "--output",
+    "artifacts"
+  ],
+  "python_executable": "C:\\Users\\admin\\AppData\\Roaming\\researchos-desktop\\.run\\zero-control-python\\python.exe",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "versions": {
+    "python": "3.14.8",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "mpmath": "1.4.1",
+    "matplotlib": "3.11.2"
+  },
+  "sha256_model": "aa072a06e2be95ed5f3bb739b41df97298d9dba13e1b883bd275f216553c8403",
+  "sha256_script": "6241c57604fd8ac83c296f443918b98210d231bb9a638e2fc332297746ccde56",
+  "config": {
+    "model_path": "C:/My/ResearcherOS/Quantum channels/model.md",
+    "gamma": [
+      "0",
+      "0.1",
+      "1"
+    ],
+    "grids": [
+      4,
+      8,
+      16
+    ],
+    "final_time": 1,
+    "amplitude_cap": 12,
+    "control_reference": [
+      1.96938943,
+      1.96410208,
+      1.91797076
+    ],
+    "physical_tolerance": 1e-12,
+    "control_reference_tolerance": 1e-07,
+    "precision_digits": [
+      60,
+      90
+    ],
+    "difference_steps": [
+      0.01,
+      0.003,
+      0.001,
+      0.0003
+    ],
+    "radii": [
+      "1",
+      "0.3",
+      "0.1",
+      "0.03",
+      "0.01",
+      "0.003",
+      "0.001"
+    ],
+    "random_directions": 128,
+    "seed_base": 20261210,
+    "subspace_seed_offset": 10000,
+    "precision_top": 5,
+    "hessian_floor": 1e-10,
+    "hessian_relative": 1e-08,
+    "precision_multiplier": 10,
+    "increment_floor": 1e-12,
+    "expansion_order": 6
+  }
+}

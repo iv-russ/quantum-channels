@@ -1,0 +1,47 @@
+{
+  "worker_id": "w01",
+  "judgments": [
+    {
+      "their_paper_title": "Quantum Control Landscapes for Generation of H and T Gates in an Open Qubit with Both Coherent and Environmental Drive",
+      "my_paper_title": "Quantum Control Landscape for a Λ‐atom in the Vicinity of Second‐Order Traps",
+      "similar": false,
+      "confidence": 0.93,
+      "rationale": "Shared use of GRAPE is secondary. The foreign study infers possible minima from numerical clustering; the own paper establishes higher-order ascent directions near a second-order trap."
+    },
+    {
+      "their_paper_title": "Quantum Control Landscapes for Generation of H and T Gates in an Open Qubit with Both Coherent and Environmental Drive",
+      "my_paper_title": "Quantum channels, complex Stiefel manifolds, and optimization",
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "Numerical sampling of discretized dynamic controls differs from transferring extrema through channel–Stiefel topology and excluding them by convexity or concavity."
+    },
+    {
+      "their_paper_title": "Are there Traps in Quantum Control Landscapes?",
+      "my_paper_title": "Quantum Control Landscape for a Λ‐atom in the Vicinity of Second‐Order Traps",
+      "similar": true,
+      "confidence": 0.99,
+      "rationale": "Both analyze variations around the same Λ-system second-order traps. The foreign paper establishes Hessian semidefiniteness; the own paper extends the local analysis to higher-order ascent, resolving whether these points are local maxima."
+    },
+    {
+      "their_paper_title": "Are there Traps in Quantum Control Landscapes?",
+      "my_paper_title": "Quantum channels, complex Stiefel manifolds, and optimization",
+      "similar": false,
+      "confidence": 0.97,
+      "rationale": "Endpoint-map rank failure and explicit dynamic Hessian analysis differ from topological extrema correspondence and convexity on the full channel space."
+    },
+    {
+      "their_paper_title": "Exploring the transition-probability-control landscape of open quantum systems: Application to a two-level case",
+      "my_paper_title": "Quantum Control Landscape for a Λ‐atom in the Vicinity of Second‐Order Traps",
+      "similar": false,
+      "confidence": 0.9,
+      "rationale": "The reported mechanism excludes critical controls altogether in a generic Lindblad setting; the own paper analyzes existing critical controls and finds higher-order escape directions. Abstract-only evidence limits comparison of proof details."
+    },
+    {
+      "their_paper_title": "Exploring the transition-probability-control landscape of open quantum systems: Application to a two-level case",
+      "my_paper_title": "Quantum channels, complex Stiefel manifolds, and optimization",
+      "similar": false,
+      "confidence": 0.96,
+      "rationale": "Absence of critical points over dynamic control fields differs from convexity-based exclusion of suboptimal extrema over all channels and their Stiefel parametrizations. The foreign proof details were not inspected."
+    }
+  ]
+}

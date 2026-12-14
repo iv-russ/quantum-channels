@@ -1,0 +1,149 @@
+{
+  "findings": [
+    {
+      "paper_title": "Quantum Control Landscape for a Λ‐atom in the Vicinity of Second‐Order Traps",
+      "paper_url": "https://doi.org/10.1002/ijch.201100165",
+      "answer": "The paper establishes that the previously identified second-order traps for a three-level Λ-system are not genuine local maxima: control variations exist that increase the objective. This increase begins at best at fourth order for weak variations, explaining optimization difficulties without establishing suboptimal local optima. GRAPE and BFGS investigations support the analytical result for the dynamic landscape near the zero control.",
+      "solution_summary": "Second-order traps need not be local optima: higher-order ascent directions exist despite difficulties for gradient optimization.",
+      "quotes": [
+        {
+          "text": "are not local maxima: there exist directions in the space of controls in which the objective grows.",
+          "why": "Explicitly distinguishes second-order trapping from a genuine suboptimal local maximum.",
+          "location": "User-supplied abstract",
+          "source_url": "https://doi.org/10.1002/ijch.201100165"
+        },
+        {
+          "text": "The growth of the objective is slow — at best 4th order for weak variations of the control.",
+          "why": "Identifies higher-order escape; restored exact punctuation from input.json after ASCII transport corruption.",
+          "location": "User-supplied abstract",
+          "source_url": "https://doi.org/10.1002/ijch.201100165"
+        }
+      ],
+      "evidence_level": "Analytical result with supporting numerical experiments, as reported in the supplied abstract.",
+      "limitations": [
+        "Extraction uses the user-supplied abstract; the publisher URL could not be retrieved. This result concerns the specified Λ-system traps, not all dynamic control landscapes.",
+        "Both specified glossaries were reread directly and returned ENOENT: C:\\Users\\admin\\Documents\\tree\\glossary.txt; C:\\Users\\admin\\Documents\\tree\\Quantum channels\\koi-structure\\glossary.txt. Supplied glossary texts were empty. No disk search was performed.",
+        "Direct reads of AGENTS.md at the working directory and its ancestors returned ENOENT. No applicable project skills were supplied."
+      ],
+      "source_urls": [
+        "https://doi.org/10.1002/ijch.201100165"
+      ],
+      "worker_id": "w01"
+    },
+    {
+      "paper_title": "Quantum channels, complex Stiefel manifolds, and optimization",
+      "paper_url": "https://doi.org/10.1007/s11128-025-04782-x",
+      "answer": "The paper proves that continuous convex objectives have no suboptimal local minima, and continuous concave objectives no suboptimal local maxima, over all quantum channels and their corresponding complex Stiefel parametrizations. Consequently, observable expectation objectives have neither type, while the specified channel/gate generation costs have no suboptimal minima. These are kinematic theorems, not a general exclusion of traps in dynamic control landscapes ([v1, §6](https://arxiv.org/html/2408.09820v1#S6)).",
+      "solution_summary": "Topology transfers extrema between channel and Stiefel representations; convexity excludes suboptimal minima, and concavity excludes suboptimal maxima.",
+      "quotes": [
+        {
+          "text": "has no local but not global minima (maxima) points",
+          "why": "Theorem 8 applies this conclusion to continuous convex (concave) objectives in both representations.",
+          "location": "arXiv v1, §6, Theorem 8; equivalent statement in v2, §5, Theorem 4",
+          "source_url": "https://arxiv.org/html/2408.09820v1#S6"
+        },
+        {
+          "text": "the existence of local but non-global extrema in this case requires further analysis.",
+          "why": "The opposite optimization directions are not covered by the absence theorem.",
+          "location": "arXiv v1, §6, paragraph following the applications of Theorem 8",
+          "source_url": "https://arxiv.org/html/2408.09820v1#S6"
+        }
+      ],
+      "evidence_level": "Rigorous analytical theorems: extrema correspondence and convexity/concavity arguments; not numerical evidence.",
+      "limitations": [
+        "Results concern optimization over the entire channel space. They do not automatically extend to restricted reachable channels or to the map from physical controls to channels.",
+        "For general convex objectives, suboptimal maxima are not excluded; for general concave objectives, suboptimal minima are not excluded.",
+        "Publisher text was unavailable. The relevant results were checked in arXiv v1 (19 August 2024), §6, Theorems 7–8, and v2 (5 September 2026), §5, Theorems 3–4. The later revision is not treated as identical to the 2025 published version.",
+        "Both specified glossary files returned ENOENT on direct rereading; no terminology substitutions were available."
+      ],
+      "source_urls": [
+        "https://doi.org/10.1007/s11128-025-04782-x",
+        "https://arxiv.org/html/2408.09820v1#S6",
+        "https://arxiv.org/html/2408.09820v2#S5"
+      ],
+      "worker_id": "w01"
+    },
+    {
+      "paper_title": "Quantum Control Landscapes for Generation of H and T Gates in an Open Qubit with Both Coherent and Environmental Drive",
+      "paper_url": "https://doi.org/10.3390/photonics10111200",
+      "answer": "For an open qubit with coherent and incoherent controls, 1000 randomized GRAPE runs produced two separated infidelity peaks for T-gate objectives using three or four matrices, with corresponding separated control families. This suggests suboptimal local minima in the discretized dynamic control landscape, but does not prove genuine local optimality or establish second-order traps. H-gate objectives and the two-matrix T-gate objective produced single peaks; these observations do not prove trap-freedom, and the two-matrix objective does not guarantee gate closeness.",
+      "solution_summary": "Numerical evidence suggests suboptimal T-gate minima; rigorous existence and trap-freedom remain unestablished.",
+      "quotes": [
+        {
+          "text": "This might indicate the possible presence of two isolated minima with different values of the infidelity",
+          "why": "The authors explicitly qualify the inference from numerical peaks.",
+          "location": "Section 5, paragraph following Table 1",
+          "source_url": "https://www.mdpi.com/2304-6732/10/11/1200"
+        }
+      ],
+      "evidence_level": "Numerical evidence in a dynamic landscape; no kinematic landscape theorem or certified local-minimum classification.",
+      "limitations": [
+        "Fixed parameters and piecewise-constant controls: T=5, M=10, ω=1, μ=0.1, γ=0.01. Finite sampling cannot exclude undiscovered extrema.",
+        "Section 6 reports that peak ordering reverses under the separately evaluated channel Frobenius-distance objective; suboptimality depends on the objective.",
+        "Glossary rereads failed with ENOENT: C:\\Users\\admin\\Documents\\tree\\glossary.txt and C:\\Users\\admin\\Documents\\tree\\Quantum channels\\koi-structure\\glossary.txt. Supplied glossary texts were empty; no disk search was performed.",
+        "Direct checks found no AGENTS.md along the workspace ancestor chain. No applicable project skills were supplied."
+      ],
+      "source_urls": [
+        "https://doi.org/10.3390/photonics10111200",
+        "https://www.mdpi.com/2304-6732/10/11/1200"
+      ],
+      "worker_id": "w02"
+    },
+    {
+      "paper_title": "Are there Traps in Quantum Control Landscapes?",
+      "paper_url": "https://doi.org/10.1103/PhysRevLett.106.120402",
+      "answer": "Pechen and Tannor analytically establish suboptimal second-order traps in dynamical quantum-control landscapes: stationary controls with negative-semidefinite Hessians, including zero control in a controllable three-level Λ-system. These arise through failure of the endpoint-map full-rank assumption; the corresponding unrestricted kinematic observable landscape remains free of suboptimal local extrema. Crucially, the paper explicitly leaves open whether its second-order traps are true local maxima, so it does not establish genuine suboptimal local extrema.",
+      "solution_summary": "Proves dynamical second-order traps through explicit Hessian analysis; true local optimality remains unresolved.",
+      "quotes": [
+        {
+          "text": "More research will be required to establish if these points are true traps",
+          "why": "Explicitly limits the result to second-order trapping.",
+          "location": "Conclusion, immediately before Figure 2; HTML line 67.",
+          "source_url": "https://arxiv.org/html/1508.05434"
+        }
+      ],
+      "evidence_level": "Analytical proof and explicit example; not numerical evidence.",
+      "limitations": [
+        "Semidefinite Hessians do not settle higher-order variations. Claims about optimization difficulties are not demonstrations of genuine local maxima.",
+        "The construction requires specified initial states, observables, and forbidden direct transitions; it does not establish trapping for every control objective.",
+        "Full text consulted: arXiv:1508.05434v1, posted in 2015, for the assigned 2011 publication.",
+        "Both mandatory glossaries returned ENOENT on exact-path reads: C:\\Users\\admin\\Documents\\tree\\glossary.txt and C:\\Users\\admin\\Documents\\tree\\Quantum channels\\koi-structure\\glossary.txt. Supplied glossary texts were empty. No disk search was performed.",
+        "No AGENTS.md existed at the directly checked workspace or ancestor paths. No applicable project skills were supplied."
+      ],
+      "source_urls": [
+        "https://doi.org/10.1103/PhysRevLett.106.120402",
+        "https://arxiv.org/html/1508.05434"
+      ],
+      "worker_id": "w03"
+    },
+    {
+      "paper_title": "Exploring the transition-probability-control landscape of open quantum systems: Application to a two-level case",
+      "paper_url": "https://doi.org/10.1103/PhysRevA.88.033420",
+      "answer": "The abstract reports an analytical result: generic two-level systems governed by Lindblad dynamics have no critical points in the transition-probability landscape over square-integrable control fields. This concerns the dynamic landscape and therefore excludes suboptimal local extrema and stationary second-order traps within that setting; it is not a kinematic landscape classification. Separately, numerical simulations identify a finite evolution time giving the highest transition probability for a target state, which does not establish a suboptimal local extremum over control fields.",
+      "solution_summary": "Analytical absence of critical controls excludes traps for the stated generic two-level Lindblad setting; evidence inspected is abstract-only.",
+      "quotes": [
+        {
+          "text": "the control landscape does not possess critical points in the space of square-integrable control fields.",
+          "why": "States the analytical result underlying the exclusion of stationary local extrema and second-order traps in the specified control space.",
+          "location": "Abstract, second sentence",
+          "source_url": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.88.033420"
+        }
+      ],
+      "evidence_level": "abstract-only; analytical result reported by authors, with separate numerical observations",
+      "limitations": [
+        "Full text was inaccessible through the APS PDF link; proof and precise genericity assumptions were not inspected.",
+        "The abstract does not justify extending the result to all open systems, higher dimensions, or constrained control spaces.",
+        "Applicable ancestor AGENTS.md files were absent at the exact paths checked; no project skills were supplied.",
+        "Mandatory glossary rereads returned ENOENT for C:\\Users\\admin\\Documents\\tree\\glossary.txt and C:\\Users\\admin\\Documents\\tree\\Quantum channels\\koi-structure\\glossary.txt. Supplied glossary texts were empty; no disk search was performed."
+      ],
+      "source_urls": [
+        "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.88.033420",
+        "https://collaborate.princeton.edu/en/publications/exploring-the-transition-probability-control-landscape-of-open-qu/"
+      ],
+      "worker_id": "w04"
+    }
+  ],
+  "corrections": [
+    "Canonical titles restored from input.json by DOI; one ASCII-corrupted dash in a supplied abstract quotation restored against input.json. Raw agent results retained."
+  ]
+}

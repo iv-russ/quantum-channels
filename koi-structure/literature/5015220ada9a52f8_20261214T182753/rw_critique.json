@@ -1,0 +1,52 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "answers_question": true,
+      "score": 92,
+      "summary": "The draft answers the research question, covers all five papers, and maintains continuous survey prose with numbered citations. It distinguishes second-order trapping, higher-order escape, conditional absence theorems, and numerical candidates without claiming a rigorous existence proof for genuine suboptimal local extrema. Optimization directions and kinematic versus dynamical domains are handled correctly. Glossary verification was unavailable: C:\\Users\\admin\\Documents\\tree\\glossary.txt and C:\\Users\\admin\\Documents\\tree\\Quantum channels\\koi-structure\\glossary.txt are reported missing in the supplied context, with empty supplied texts; neither was reread or searched for.",
+      "gaps": [],
+      "comments": [
+        {
+          "severity": "minor",
+          "span": "repeated searches produce two separated objective-value peaks",
+          "issue": "The numerical evidence is appropriately qualified, but its finite-dimensional control domain remains implicit. The experiments use piecewise-constant controls with a fixed time partition; this matters when comparing candidate minima with extrema over unrestricted control functions. See [5, Sections 4–5](https://www.mdpi.com/2304-6732/10/11/1200).",
+          "fix": "Specify that these are repeated GRAPE searches within the tested piecewise-constant control parametrization."
+        },
+        {
+          "severity": "minor",
+          "span": "Thus the positive results establish second-order trapping and candidate suboptimal minima",
+          "issue": "The central answer is correct but slightly indirect: the reader must infer that the results surveyed do not establish the existence of genuine suboptimal local extrema. The distinction is supported by the higher-order escape result in [2](https://onlinelibrary.wiley.com/doi/abs/10.1002/ijch.201100165) and the explicitly tentative numerical interpretation in [5](https://www.mdpi.com/2304-6732/10/11/1200).",
+          "fix": "Make the conclusion explicit: 'The results surveyed therefore do not provide a rigorous existence proof of genuine suboptimal local extrema: the positive evidence concerns second-order trapping and numerical candidates, while the absence results remain conditional on the objective, optimization direction, and control domain.'"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "round": 2,
+      "answers_question": true,
+      "score": 95,
+      "summary": "The revision answers the research question across all five papers in continuous survey prose with numbered citations. Both prior comments are addressed: the numerical evidence is explicitly restricted to GRAPE searches within the tested piecewise-constant parametrization, and the conclusion explicitly distinguishes that evidence and second-order trapping from rigorous existence proofs of genuine suboptimal local extrema. The fourth-order escape statement agrees with the [2012 abstract](https://onlinelibrary.wiley.com/doi/10.1002/ijch.201100165); the generic two-level, square-integrable-control qualification agrees with the [2013 abstract](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.88.033420); and the numerical qualifications agree with the [2023 article](https://www.mdpi.com/2304-6732/10/11/1200). The convex-minimum/concave-maximum directions and distinction between full-channel optimization and dynamical control are correctly maintained. Independent verification of [3] was limited to its publisher abstract, which confirms the channel–quotient homeomorphism but does not expose the detailed extrema theorem. No blocking gap was identified. Both glossary reads actually returned ENOENT; review continued with the supplied empty glossaries.",
+      "gaps": [],
+      "comments": [],
+      "pass": true,
+      "glossary_read_attempts": [
+        {
+          "path": "C:\\Users\\admin\\Documents\\tree\\glossary.txt",
+          "result": "ENOENT: no such file or directory, open 'C:\\Users\\admin\\Documents\\tree\\glossary.txt'"
+        },
+        {
+          "path": "C:\\Users\\admin\\Documents\\tree\\Quantum channels\\koi-structure\\glossary.txt",
+          "result": "ENOENT: no such file or directory, open 'C:\\Users\\admin\\Documents\\tree\\Quantum channels\\koi-structure\\glossary.txt'"
+        }
+      ]
+    }
+  ],
+  "final_score": 95,
+  "final_pass": true,
+  "revision_addressed": [
+    "Specified that the numerical results come from GRAPE searches within the tested piecewise-constant control parametrization.",
+    "Made explicit that the surveyed positive results do not constitute a rigorous existence proof of genuine suboptimal local extrema."
+  ],
+  "protocol_note": "First reviewer did not attempt glossary rereads; final independent reviewer performed the required exact-path reads, both ENOENT."
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "agent-0f16855d40134e2c8717516af3c12a16",
+    "run_id": "run-209eb81c4aa04d9392d915848b936a5b",
+    "role": "Literature reader w01",
+    "backend": "codex",
+    "status": "completed",
+    "parent_id": "agent-151c8b37fc9e4b6a8f9cc4a752578b4b",
+    "allow_edits": 0,
+    "updated_at": "2026-12-14T18:31:20.476621+00:00"
+  },
+  {
+    "id": "agent-ef21d914f3fc46638f4c3e3786fcc89b",
+    "run_id": "run-209eb81c4aa04d9392d915848b936a5b",
+    "role": "Literature reader w02",
+    "backend": "codex",
+    "status": "completed",
+    "parent_id": "agent-151c8b37fc9e4b6a8f9cc4a752578b4b",
+    "allow_edits": 0,
+    "updated_at": "2026-12-14T18:30:59.064106+00:00"
+  },
+  {
+    "id": "agent-cf3a2f39a17a404eb64db1102100e7f4",
+    "run_id": "run-209eb81c4aa04d9392d915848b936a5b",
+    "role": "Literature reader w04",
+    "backend": "codex",
+    "status": "completed",
+    "parent_id": "agent-151c8b37fc9e4b6a8f9cc4a752578b4b",
+    "allow_edits": 0,
+    "updated_at": "2026-12-14T18:31:04.422031+00:00"
+  },
+  {
+    "id": "agent-00057ef54e4b47d5a838455c54d39b8a",
+    "run_id": "run-209eb81c4aa04d9392d915848b936a5b",
+    "role": "Literature reader w03",
+    "backend": "codex",
+    "status": "completed",
+    "parent_id": "agent-151c8b37fc9e4b6a8f9cc4a752578b4b",
+    "allow_edits": 0,
+    "updated_at": "2026-12-14T18:30:54.368713+00:00"
+  },
+  {
+    "id": "agent-bbb7d3076830460aa8856e83ee981690",
+    "run_id": "run-209eb81c4aa04d9392d915848b936a5b",
+    "role": "w02 cross-exchange",
+    "backend": "codex",
+    "status": "completed",
+    "parent_id": "agent-151c8b37fc9e4b6a8f9cc4a752578b4b",
+    "allow_edits": 0,
+    "updated_at": "2026-12-14T18:32:30.277684+00:00"
+  },
+  {
+    "id": "agent-5fad54f4af474cb2b6cb955ad5b9e5a6",
+    "run_id": "run-209eb81c4aa04d9392d915848b936a5b",
+    "role": "w04 cross-exchange",
+    "backend": "codex",
+    "status": "completed",
+    "parent_id": "agent-151c8b37fc9e4b6a8f9cc4a752578b4b",
+    "allow_edits": 0,
+    "updated_at": "2026-12-14T18:32:32.121219+00:00"
+  },
+  {
+    "id": "agent-e1524f6bd36546d09ad6bc679ba2e50a",
+    "run_id": "run-209eb81c4aa04d9392d915848b936a5b",
+    "role": "w03 cross-exchange",
+    "backend": "codex",
+    "status": "completed",
+    "parent_id": "agent-151c8b37fc9e4b6a8f9cc4a752578b4b",
+    "allow_edits": 0,
+    "updated_at": "2026-12-14T18:32:31.783893+00:00"
+  },
+  {
+    "id": "agent-3f6623f3af35470cb37e200f596ae9cd",
+    "run_id": "run-209eb81c4aa04d9392d915848b936a5b",
+    "role": "w01 cross-exchange",
+    "backend": "codex",
+    "status": "completed",
+    "parent_id": "agent-151c8b37fc9e4b6a8f9cc4a752578b4b",
+    "allow_edits": 0,
+    "updated_at": "2026-12-14T18:32:39.702198+00:00"
+  },
+  {
+    "id": "agent-3f856edd299544bab8e3b133ddaecfb9",
+    "run_id": "run-209eb81c4aa04d9392d915848b936a5b",
+    "role": "Independent Related Work Critic",
+    "backend": "codex",
+    "status": "completed",
+    "parent_id": "agent-151c8b37fc9e4b6a8f9cc4a752578b4b",
+    "allow_edits": 0,
+    "updated_at": "2026-12-14T18:34:15.906541+00:00"
+  },
+  {
+    "id": "agent-2170e6fcd97b4a5f965e1b5b6aa24cb1",
+    "run_id": "run-209eb81c4aa04d9392d915848b936a5b",
+    "role": "Independent Related Work Critic round 2",
+    "backend": "codex",
+    "status": "completed",
+    "parent_id": "agent-151c8b37fc9e4b6a8f9cc4a752578b4b",
+    "allow_edits": 0,
+    "updated_at": "2026-12-14T18:36:02.858065+00:00"
+  }
+]

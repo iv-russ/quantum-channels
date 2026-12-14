@@ -1,0 +1,30 @@
+[
+  {
+    "paper_index": 0,
+    "url": "https://arxiv.org/html/2408.09820v1",
+    "version": "Author preprint v1, 2024; section 6, Theorems 7 and 8",
+    "supplementary_version": "https://arxiv.org/html/2408.09820v2",
+    "note": "Later v2 dated 2026; corresponding extrema results are Theorems 3 and 4. Publisher 2025 abstract verified; publisher full text subscription-only."
+  },
+  {
+    "paper_index": 1,
+    "url": "https://www.mdpi.com/2304-6732/10/11/1200",
+    "version": "Published open-access full text, sections 5-6; user also supplied abstract"
+  },
+  {
+    "paper_index": 2,
+    "url": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.88.033420",
+    "version": "Publisher abstract; detailed genericity hypotheses not independently checked in full text"
+  },
+  {
+    "paper_index": 3,
+    "url": "https://doi.org/10.1002/ijch.201100165",
+    "version": "User-supplied abstract corroborated by institutional metadata",
+    "corroborating_url": "https://cris.iucc.ac.il/en/publications/quantum-control-landscape-for-a-%CE%BB-atom-in-the-vicinity-of-second-/"
+  },
+  {
+    "paper_index": 4,
+    "url": "https://arxiv.org/html/1508.05434",
+    "version": "Author manuscript uploaded 2015 for 2011 PRL; conclusion and Lambda construction"
+  }
+]

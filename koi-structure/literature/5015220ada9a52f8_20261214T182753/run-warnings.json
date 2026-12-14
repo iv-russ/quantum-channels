@@ -1,0 +1,23 @@
+[
+  {
+    "stage": "glossary",
+    "path": "C:\\Users\\admin\\Documents\\tree\\glossary.txt",
+    "error": "File not found; supplied glossary empty"
+  },
+  {
+    "stage": "glossary",
+    "path": "C:\\Users\\admin\\Documents\\tree\\Quantum channels\\koi-structure\\glossary.txt",
+    "error": "File not found; supplied glossary empty"
+  },
+  {
+    "stage": "MCP spawn_agents",
+    "path": "C:\\Program Files\\ResearcherOS\\resources\\server\\_internal\\.run",
+    "error": "PermissionError: [WinError 5] Access denied",
+    "recovery": "ResearcherOS --research-runtime dispatch launched successfully"
+  },
+  {
+    "stage": "partition runtime",
+    "error": "python.exe unavailable",
+    "recovery": "Python-compatible MT19937 shuffle implemented in JavaScript"
+  }
+]

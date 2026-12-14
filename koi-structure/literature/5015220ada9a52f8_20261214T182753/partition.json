@@ -1,0 +1,26 @@
+{
+  "seed": 1343562250,
+  "algorithm": "Python random.Random integer seeding, MT19937 and getrandbits shuffle, implemented in JS",
+  "order": [
+    3,
+    1,
+    4,
+    2,
+    0
+  ],
+  "buckets": [
+    [
+      3,
+      0
+    ],
+    [
+      1
+    ],
+    [
+      4
+    ],
+    [
+      2
+    ]
+  ]
+}

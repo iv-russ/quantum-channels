@@ -1,0 +1,33 @@
+{
+  "worker_id": "w04",
+  "judgments": [
+    {
+      "their_paper_title": "Quantum Control Landscape for a Λ‐atom in the Vicinity of Second‐Order Traps",
+      "my_paper_title": "Exploring the transition-probability-control landscape of open quantum systems: Application to a two-level case",
+      "similar": false,
+      "confidence": 0.94,
+      "rationale": "The Λ-system analysis establishes higher-order ascent directions at existing stationary second-order traps. My paper reports absence of critical controls for generic two-level Lindblad dynamics, excluding extrema without analyzing escape from stationary points. Its proof was not inspected."
+    },
+    {
+      "their_paper_title": "Quantum channels, complex Stiefel manifolds, and optimization",
+      "my_paper_title": "Exploring the transition-probability-control landscape of open quantum systems: Application to a two-level case",
+      "similar": false,
+      "confidence": 0.99,
+      "rationale": "The channel paper uses convexity and concavity plus topological correspondence between channel and Stiefel representations. My paper reports absence of critical points directly in a dynamic control-field landscape; no shared convexity or topological-transfer mechanism is established."
+    },
+    {
+      "their_paper_title": "Quantum Control Landscapes for Generation of H and T Gates in an Open Qubit with Both Coherent and Environmental Drive",
+      "my_paper_title": "Exploring the transition-probability-control landscape of open quantum systems: Application to a two-level case",
+      "similar": false,
+      "confidence": 0.98,
+      "rationale": "The gate paper infers possible minima from randomized numerical optimization and separated infidelity peaks in discretized controls. My paper's relevant result analytically excludes critical controls in a square-integrable control space. Shared open-qubit dynamics does not establish a shared solution method."
+    },
+    {
+      "their_paper_title": "Are there Traps in Quantum Control Landscapes?",
+      "my_paper_title": "Exploring the transition-probability-control landscape of open quantum systems: Application to a two-level case",
+      "similar": false,
+      "confidence": 0.89,
+      "rationale": "The trap paper constructs stationary controls with semidefinite Hessians using endpoint-map rank failure, leaving genuine local optimality unresolved. My paper reports absence of critical controls for generic two-level Lindblad systems. Both address dynamic landscapes analytically, but the supplied evidence establishes no shared proof mechanism; my paper was inspected only at abstract level."
+    }
+  ]
+}

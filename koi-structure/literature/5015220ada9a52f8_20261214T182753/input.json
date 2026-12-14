@@ -1,0 +1,45 @@
+{
+  "run_id": "5015220ada9a52f8_20261214T182753",
+  "query_hash": "5015220ada9a52f8",
+  "question": "What results do these papers establish regarding the existence of suboptimal local extrema in quantum control?",
+  "created_at": "2026-12-14T18:27:53Z",
+  "status": "staged",
+  "count": 5,
+  "papers": [
+    {
+      "title": "Quantum channels, complex Stiefel manifolds, and optimization",
+      "url": "https://doi.org/10.1007/s11128-025-04782-x",
+      "authors": "Ivan Russkikh, Boris Volkov, Alexander Pechen",
+      "year": 2025,
+      "abstract": ""
+    },
+    {
+      "title": "Quantum Control Landscapes for Generation of H and T Gates in an Open Qubit with Both Coherent and Environmental Drive",
+      "url": "https://doi.org/10.3390/photonics10111200",
+      "authors": "Vadim N. Petruhanov, Alexander N. Pechen",
+      "year": 2023,
+      "abstract": "An important problem in quantum computation is the generation of single-qubit quantum gates such as Hadamard (H) and π/8 (T) gates, which are components of a universal set of gates. Qubits in experimental realizations of quantum computing devices are interacting with their environment. While the environment is often considered as an obstacle leading to a decrease in the gate fidelity, in some cases, it can be used as a resource. Here, we consider the problem of the optimal generation of H and T gates using coherent control and the environment as a resource acting on the qubit via incoherent control. For this problem, we studied the quantum control landscape, which represents the behavior of the infidelity as a functional of the controls. We considered three landscapes, with infidelities defined by steering between two, three (via Goerz–Reich–Koch approach), and four matrices in the qubit Hilbert space. We observed that, for the H gate, which is a Clifford gate, for all three infidelities, the distributions of minimal values obtained with a gradient search have a simple form with just one peak. However, for the T gate, which is a non-Clifford gate, the situation is surprisingly different—this distribution for the infidelity defined by two matrices also has one peak, whereas distributions for the infidelities defined by three and four matrices have two peaks, which might indicate the possible existence of two isolated minima in the control landscape. It is important that, among these three infidelities, only those defined with three and four matrices guarantee the closeness of the generated gate to a target and can be used as a good measure of closeness. We studied sets of optimized solutions for the most general and previously unexplored case of coherent and incoherent controls acting together and discovered that they form sub-manifolds in the control space, and unexpectedly, in some cases, two isolated sub-manifolds."
+    },
+    {
+      "title": "Exploring the transition-probability-control landscape of open quantum systems: Application to a two-level case",
+      "url": "https://doi.org/10.1103/PhysRevA.88.033420",
+      "authors": "Fei Yang, Shuang Cong, Ruixing Long, Tak-San Ho, Rebing Wu, Herschel Rabitz",
+      "year": 2013,
+      "abstract": ""
+    },
+    {
+      "title": "Quantum Control Landscape for a Λ‐atom in the Vicinity of Second‐Order Traps",
+      "url": "https://doi.org/10.1002/ijch.201100165",
+      "authors": "Alexander N. Pechen, David J. Tannor",
+      "year": 2012,
+      "abstract": "Abstract We show that the second‐order traps in the control landscape for a three‐level Λ‐system found in our previous work ( Phys. Rev. Lett. 2011 , 106 , 120402) are not local maxima: there exist directions in the space of controls in which the objective grows. The growth of the objective is slow — at best 4th order for weak variations of the control. This implies that simple gradient methods would be problematic in the vicinity of second‐order traps, where more sophisticated algorithms that exploit the higher order derivative information are necessary to climb up the control landscape efficiently. The theory is supported by a numerical investigation of the landscape in the vicinity of the ε ( t )=0 second‐order trap, performed using the GRAPE and BFGS algorithms."
+    },
+    {
+      "title": "Are there Traps in Quantum Control Landscapes?",
+      "url": "https://doi.org/10.1103/PhysRevLett.106.120402",
+      "authors": "Alexander N. Pechen, David J. Tannor",
+      "year": 2011,
+      "abstract": ""
+    }
+  ]
+}

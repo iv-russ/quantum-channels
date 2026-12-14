@@ -1,0 +1,13 @@
+[
+  {
+    "run_id": "5015220ada9a52f8_20261214T182753",
+    "query_hash": "5015220ada9a52f8",
+    "question": "What results do these papers establish regarding the existence of suboptimal local extrema in quantum control?",
+    "created_at": "2026-12-14T18:27:53Z",
+    "count": 5,
+    "status": "staged",
+    "cluster_backend": "cursor_chat",
+    "path": "literature/5015220ada9a52f8_20261214T182753",
+    "report_markdown": "literature/5015220ada9a52f8_20261214T182753/report.md"
+  }
+]

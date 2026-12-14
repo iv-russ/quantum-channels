@@ -1,0 +1,24 @@
+{
+  "started_utc": "2026-12-14T17:48:00Z",
+  "python": "C:\\Users\\admin\\AppData\\Roaming\\researchos-desktop\\.run\\zero-control-python\\python.exe",
+  "versions": {
+    "python": "3.14.8",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "mpmath": "1.4.1"
+  },
+  "commands": [
+    "python -X utf8 escape_radius.py prepare",
+    "python -X utf8 escape_radius.py 0",
+    "python -X utf8 escape_radius.py 1",
+    "python -X utf8 escape_radius.py 2",
+    "python -X utf8 escape_radius.py 3",
+    "python -X utf8 escape_radius.py 4"
+  ],
+  "sha256": {
+    "zero_control.py": "6241c57604fd8ac83c296f443918b98210d231bb9a638e2fc332297746ccde56",
+    "model.md": "aa072a06e2be95ed5f3bb739b41df97298d9dba13e1b883bd275f216553c8403",
+    "escape_radius.py": "a4caecf9dd860328db78fab56a73687b40033b1d7e65367e8f0efc8fa80e6429",
+    "config.json": "1cf477657b65ccc1bef5ebf6772c10c3bb4f77608695cdc0a8b2300a7b463741"
+  }
+}

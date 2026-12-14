@@ -1,0 +1,59 @@
+{
+  "stage": "final",
+  "checks": {
+    "paper_count": 5,
+    "unique_primary_assignments": 5,
+    "all_input_titles_preserved": true,
+    "all_papers_have_required_fields": true,
+    "all_quotes_in_findings": true,
+    "abstract_quotes_exact": true,
+    "related_work_continuous_prose": true,
+    "related_work_cites_all_five": true,
+    "report_has_five_paper_blocks": true,
+    "report_has_required_sections": true,
+    "similarity_edges": 9,
+    "directed_judgments": 18
+  },
+  "critic_pass": true,
+  "critic_score": 95,
+  "all_participants_completed": true,
+  "final_related_work_embedded": true,
+  "required_files": [
+    {
+      "file": "report.md",
+      "bytes": 12884
+    },
+    {
+      "file": "index.json",
+      "bytes": 40861
+    },
+    {
+      "file": "findings.json",
+      "bytes": 12629
+    },
+    {
+      "file": "similarity.json",
+      "bytes": 8411
+    },
+    {
+      "file": "related_work.draft.md",
+      "bytes": 3185
+    },
+    {
+      "file": "related_work.md",
+      "bytes": 3341
+    },
+    {
+      "file": "rw_critique.json",
+      "bytes": 4892
+    },
+    {
+      "file": "partition.json",
+      "bytes": 295
+    },
+    {
+      "file": "sources.json",
+      "bytes": 1259
+    }
+  ]
+}

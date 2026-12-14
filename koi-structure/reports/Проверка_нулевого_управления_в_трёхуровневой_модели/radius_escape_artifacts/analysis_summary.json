@@ -1,0 +1,21 @@
+{
+  "small_gamma_slope": 0.49989283884988406,
+  "small_gamma_spread": 0.0004934611443030346,
+  "total": 1097,
+  "sequential": true,
+  "counts": {
+    "float64_baseline": 5,
+    "float64_reference": 1,
+    "float64_ray": 94,
+    "float64_search": 977,
+    "float64_final_physical": 5,
+    "decimal_60": 5,
+    "decimal_90": 5,
+    "interval80_taylor180": 5
+  },
+  "max_amplitude": 2.0974702136889625,
+  "max_trace_error": 5.551115123126336e-16,
+  "max_hermiticity_error": 2.4511905838415747e-16,
+  "min_eigenvalue": 7.605921214409433e-19,
+  "max_precision_difference": 2.6875063e-68
+}
